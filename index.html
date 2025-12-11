@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+<!-- استبدل الـmeta tags الحالية بهذه -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="HandheldFriendly" content="true">
+<meta name="MobileOptimized" content="width">
+<meta name="format-detection" content="telephone=no">
+    <title>موبايل تك - دليل الهواتف الذكية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- الخلفيات المتحركة -->
+    <div class="animated-bg"></div>
+    <div class="floating-dots"></div>
+
+    <!-- النافبار -->
+    <nav class="navbar">
+        <!-- داخل <div class="navbar"> <div class="container"> -->
+<div class="theme-toggle">
+    <button id="themeToggle" class="theme-btn" title="تبديل الوضع">
+        <i class="fas fa-moon"></i>
+        <span class="theme-text">داكن</span>
+    </button>
+</div>
+        <div class="container">
+            <a href="#home" class="logo">
+                <i class="fas fa-mobile-alt logo-icon"></i>
+                <span class="logo-gradient">موبايل تك</span>
+            </a>
+            
+            <ul class="nav-links">
+                <li><a href="#home" class="active">🏠 الرئيسية</a></li>
+                <li><a href="#featured-phones">⭐ المميزة</a></li>
+                <li><a href="#all-phones">📱 جميع الهواتف</a></li>
+                <li><a href="#comparison">⚖️ المقارنة</a></li>
+                <li><a href="#brands">🏷️ الماركات</a></li>
+                <li><a href="#contact">📞 اتصل بنا</a></li>
+            </ul>
+            
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="ابحث عن هاتف أو ماركة...">
+                <button id="searchBtn"><i class="fas fa-search"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- الهيرو سيكشن -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>أكبر دليل عربي<br><span>للـهواتف الذكية</span></h1>
+                <p class="hero-subtitle">ابحث، قارن، واختار هاتفك المثالي من بين آلاف الهواتف مع أحدث المواصفات والأسعار الحقيقية</p>
+                
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">+500</span>
+                        <span class="stat-label">هاتف ذكي</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">+15</span>
+                        <span class="stat-label">ماركة عالمية</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">يوميًا</span>
+                        <span class="stat-label">تحديث الأسعار</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">+50K</span>
+                        <span class="stat-label">مستخدم راضي</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- القسم الرئيسي -->
+    <main class="container">
+        <!-- قسم الهواتف المميزة -->
+        <section id="featured-phones" class="section">
+            <h2 class="section-title">🔥 الهواتف الأكثر طلباً</h2>
+            <div class="phones-grid" id="featuredGrid">
+                <!-- سيتم إضافة الهواتف هنا عبر JavaScript -->
+            </div>
+        </section>
+
+        <!-- قسم جميع الهواتف -->
+        <section id="all-phones" class="section">
+            <div class="section-header">
+                <h2 class="section-title">📱 جميع الهواتف</h2>
+                <div class="filter-controls">
+                    <select id="brandFilter" class="filter-select">
+                        <option value="all">🏷️ جميع الماركات</option>
+                        <option value="samsung">سامسونج</option>
+                        <option value="apple">أبل</option>
+                        <option value="xiaomi">شاومي</option>
+                        <option value="huawei">هواوي</option>
+                        <option value="oppo">أوبو</option>
+                        <option value="nokia">نوكيا</option>
+                        <option value="oneplus">ون بلص</option>
+                        <option value="vivo">فيفو</option>
+                        <option value="realme">ريلمي</option>
+                        <option value="honor">هونر</option>
+                        <option value="redmagic">ريد ماجيك</option>
+                        <option value="infinix">إنفينكس</option>
+                        <option value="motorola">موتورولا</option>
+                    </select>
+                    <select id="priceFilter" class="filter-select">
+                        <option value="all">💰 جميع الفئات</option>
+                        <option value="budget">اقتصادي (أقل من 15,000)</option>
+                        <option value="mid">متوسط (15,000 - 30,000)</option>
+                        <option value="high">مميز (30,000 - 50,000)</option>
+                        <option value="flagship">الأعلى (أكثر من 50,000)</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="phones-grid" id="phonesGrid">
+                <!-- سيتم إضافة الهواتف هنا عبر JavaScript -->
+            </div>
+            
+            <div class="load-more-container">
+                <button id="loadMoreBtn" class="load-more-btn">
+                    <i class="fas fa-plus"></i> تحميل المزيد من الهواتف
+                </button>
+            </div>
+        </section>
+
+        <!-- قسم الماركات -->
+        <section id="brands" class="section">
+            <h2 class="section-title">🏷️ أشهر الماركات</h2>
+            <div class="brands-grid">
+                <div class="brand-card" data-brand="samsung">
+                    <i class="fab fa-android"></i>
+                    <h3>سامسونج</h3>
+                    <p>+120 هاتف</p>
+                </div>
+                <div class="brand-card" data-brand="apple">
+                    <i class="fab fa-apple"></i>
+                    <h3>أبل</h3>
+                    <p>+45 هاتف</p>
+                </div>
+                <div class="brand-card" data-brand="xiaomi">
+                    <i class="fas fa-bolt"></i>
+                    <h3>شاومي</h3>
+                    <p>+85 هاتف</p>
+                </div>
+                <div class="brand-card" data-brand="huawei">
+                    <i class="fas fa-camera"></i>
+                    <h3>هواوي</h3>
+                    <p>+60 هاتف</p>
+                </div>
+                <div class="brand-card" data-brand="oppo">
+                    <i class="fas fa-mobile-alt"></i>
+                    <h3>أوبو</h3>
+                    <p>+40 هاتف</p>
+                </div>
+                <div class="brand-card" data-brand="oneplus">
+                    <i class="fas fa-rocket"></i>
+                    <h3>ون بلص</h3>
+                    <p>+25 هاتف</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم المقارنة -->
+        <section id="comparison" class="section comparison-section">
+            <h2 class="section-title">⚖️ قارن بين الهواتف</h2>
+            <p style="text-align: center; color: var(--gray); margin-bottom: 40px;">اختر هاتفين وقارن بين مواصفاتهم وسعرهم</p>
+            
+            <div class="comparison-container">
+                <div class="comparison-phone" id="phone1">
+                    <div class="comparison-placeholder">
+                        <i class="fas fa-plus"></i>
+                        <p>اختر الهاتف الأول</p>
+                    </div>
+                </div>
+                
+                <div class="vs-icon">
+                    <span>VS</span>
+                </div>
+                
+                <div class="comparison-phone" id="phone2">
+                    <div class="comparison-placeholder">
+                        <i class="fas fa-plus"></i>
+                        <p>اختر الهاتف الثاني</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="comparison-result" id="comparisonResult">
+                <!-- نتائج المقارنة ستظهر هنا -->
+            </div>
+            
+            <div class="clear-comparison" style="text-align: center; margin-top: 30px;">
+                <button id="clearComparisonBtn" class="btn btn-outline">
+                    <i class="fas fa-redo"></i> مسح المقارنة
+                </button>
+            </div>
+        </section>
+
+        <!-- قسم اتصل بنا -->
+        <section id="contact" class="section">
+            <h2 class="section-title">📞 تواصل معنا</h2>
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <h3>البريد الإلكتروني</h3>
+                    <p>info@mobiletech.com</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <h3>رقم الهاتف</h3>
+                    <p>+20 123 456 7890</p>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <h3>العنوان</h3>
+                    <p>القاهرة، مصر</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- نافذة عرض التفاصيل -->
+    <div id="phoneModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modalContent">
+                <!-- محتوى تفاصيل الهاتف -->
+            </div>
+        </div>
+    </div>
+
+    <!-- الفوتر -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>📱 موبايل تك</h3>
+                    <p>مرجعك الشامل لمعلومات ومواصفات الهواتف الذكية في العالم العربي</p>
+                </div>
+                <div class="footer-section">
+                    <h3>🔗 روابط سريعة</h3>
+                    <ul>
+                        <li><a href="#home"><i class="fas fa-home"></i> الرئيسية</a></li>
+                        <li><a href="#featured-phones"><i class="fas fa-star"></i> الهواتف المميزة</a></li>
+                        <li><a href="#all-phones"><i class="fas fa-mobile-alt"></i> جميع الهواتف</a></li>
+                        <li><a href="#comparison"><i class="fas fa-balance-scale"></i> المقارنة</a></li>
+                        <li><a href="#brands"><i class="fas fa-tags"></i> الماركات</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>🌐 تابعنا</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2024 موبايل تك. جميع الحقوق محفوظة.</p>
+                <p style="font-size: 14px; margin-top: 10px;">تم التطوير بـ ❤️ في مصر</p>
+            </div>
+        </div>
+    </footer>
+    <script src="mobile-fixes.js"></script>
+    <script src="script.js"></script>
+    <script src="darkMode.js"></script>
+</body>
+</html>
